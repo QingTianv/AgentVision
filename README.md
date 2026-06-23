@@ -347,6 +347,9 @@ MIT
 **输入：** 一张 188×190 的游戏角色截图  
 **命令：** `python vision.py screenshot.png --character`
 
+![游戏角色截图](Screenshot%202026-06-24%20010346.png)
+
+
 ```
 --- screenshot.png (188x190) ---
   模糊度: 锐利 (1495.5)   亮度: 正常 (75.4)   对比度: 正常 (59.3)
